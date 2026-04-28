@@ -1,0 +1,148 @@
+{
+  "_instructions": "Add each client as an object in the 'clients' array. See the existing examples for format. The 'topics' and 'keywords' fields are what the AI uses to find relevant stories even when the client is not mentioned by name.",
+  "clients": [
+    {
+      "name": "Law Zero",
+      "active": true,
+      "description": "A Canadian law firm. Monitor for news about the firm itself, its lawyers, and relevant legal industry developments.",
+      "direct_names": [
+        "Law Zero",
+        "LawZero"
+      ],
+      "industry": "Legal services, law firm, Canadian law",
+      "topics": [
+        "Canadian legal industry news",
+        "law firm mergers and acquisitions Canada",
+        "Canadian Bar Association announcements",
+        "access to justice Canada",
+        "legal technology Canada",
+        "regulatory changes affecting law firms",
+        "legal aid Canada",
+        "court system reforms Canada"
+      ],
+      "keywords": [
+        "Law Zero",
+        "LawZero"
+      ],
+      "government_departments": [
+        "Department of Justice Canada",
+        "Justice Canada",
+        "Courts Administration Service",
+        "Canadian Judicial Council"
+      ],
+      "watch_committees": [
+        "JUST",
+        "SECU"
+      ],
+      "committee_topics": [
+        "justice committee",
+        "legal system reform",
+        "access to justice",
+        "legal profession regulation",
+        "court modernization"
+      ]
+    },
+    {
+      "name": "Volatus",
+      "active": true,
+      "description": "Volatus Aerospace is a Canadian company operating in the unmanned aerial vehicle (UAV/drone) sector, including drone manufacturing, services, and solutions.",
+      "direct_names": [
+        "Volatus",
+        "Volatus Aerospace",
+        "Volatus Drones"
+      ],
+      "industry": "Aerospace, UAV, drones, unmanned aerial vehicles, remotely piloted aircraft systems (RPAS)",
+      "topics": [
+        "Canadian government UAV drone procurement",
+        "Transport Canada drone regulations RPAS",
+        "unmanned aerial vehicle policy Canada",
+        "drone delivery Canada",
+        "drone surveillance Canada public safety",
+        "National Defence UAV Canada",
+        "emergency services drones Canada",
+        "drone industry Canada funding",
+        "RPAS regulations Canada",
+        "counter-drone policy Canada",
+        "drone infrastructure inspection Canada",
+        "NATO drone procurement",
+        "Canadian aerospace industry news",
+        "Innovation Science Economic Development aerospace Canada"
+      ],
+      "keywords": [
+        "Volatus",
+        "drone Canada",
+        "UAV Canada",
+        "RPAS Canada",
+        "unmanned aerial vehicle Canada",
+        "remotely piloted aircraft Canada"
+      ],
+      "government_departments": [
+        "Transport Canada",
+        "Department of National Defence",
+        "Innovation Science and Economic Development Canada",
+        "Public Safety Canada",
+        "Natural Resources Canada",
+        "Environment and Climate Change Canada",
+        "Royal Canadian Mounted Police"
+      ],
+      "watch_committees": [
+        "TRAN",
+        "NDDN",
+        "SECU",
+        "INDU"
+      ],
+      "committee_topics": [
+        "transport committee drone",
+        "defence committee UAV",
+        "drone regulations",
+        "RPAS policy",
+        "aerospace industry",
+        "unmanned systems"
+      ]
+    }
+  ],
+  "_add_new_client_template": {
+    "name": "Client Name Here",
+    "active": true,
+    "description": "What does this client do? One or two sentences.",
+    "direct_names": [
+      "Primary Name",
+      "Any Alternate Name or Abbreviation"
+    ],
+    "industry": "Their industry and sector, described in plain language",
+    "topics": [
+      "Topic or issue area relevant to this client even if not mentioned by name",
+      "Add as many as needed - these power the smart matching"
+    ],
+    "keywords": [
+      "Search keyword 1",
+      "Search keyword 2"
+    ],
+    "government_departments": [
+      "Relevant federal department name"
+    ],
+    "watch_committees": [
+      "HESA",
+      "TRAN"
+    ],
+    "committee_topics": [
+      "description of committee topic to watch"
+    ]
+  },
+  "_committee_codes_reference": {
+    "AGRI": "Standing Committee on Agriculture and Agri-Food",
+    "CIMM": "Standing Committee on Citizenship and Immigration",
+    "ENVI": "Standing Committee on Environment and Sustainable Development",
+    "FINA": "Standing Committee on Finance",
+    "HESA": "Standing Committee on Health",
+    "INAN": "Standing Committee on Indigenous and Northern Affairs",
+    "INDU": "Standing Committee on Industry and Technology",
+    "JUST": "Standing Committee on Justice and Human Rights",
+    "NDDN": "Standing Committee on National Defence",
+    "OGGO": "Standing Committee on Government Operations and Estimates",
+    "PACP": "Standing Committee on Public Accounts",
+    "SECU": "Standing Committee on Public Safety and National Security",
+    "TRAN": "Standing Committee on Transport, Infrastructure and Communities",
+    "HUMA": "Standing Committee on Human Resources, Skills and Social Development"
+  }
+}

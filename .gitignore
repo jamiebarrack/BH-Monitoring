@@ -1,0 +1,22 @@
+# Environment — contains API keys and passwords, never commit
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Runtime data (seen articles cache, logs)
+data/seen_articles.json
+data/*.log
+data/last_run.json
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
